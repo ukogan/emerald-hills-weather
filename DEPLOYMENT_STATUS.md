@@ -34,7 +34,7 @@ npm start
 ### Option 2: Docker (Requires Docker Installation)
 ```bash
 docker build -t emerald-hills-weather .
-docker run -p 3001:3001 -e OPENWEATHER_API_KEY=4fbec2f0bcd64a22cee817d71c8f5908 emerald-hills-weather
+docker run -p 3001:3001 -e OPENWEATHER_API_KEY=your_openweather_api_key_here emerald-hills-weather
 ```
 
 ### Option 3: GitHub Actions (Ready to Activate)
