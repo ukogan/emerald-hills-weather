@@ -13,7 +13,7 @@ Go to: https://vercel.com/new
 In the deployment settings, add:
 
 ```
-OPENWEATHER_API_KEY=4fbec2f0bcd64a22cee817d71c8f5908
+OPENWEATHER_API_KEY=your_openweather_api_key_here
 NODE_ENV=production
 PORT=3001
 ```
@@ -37,7 +37,7 @@ vercel --prod
 
 # Add environment variable
 vercel env add OPENWEATHER_API_KEY production
-# Enter: 4fbec2f0bcd64a22cee817d71c8f5908
+# Enter: your_openweather_api_key_here
 ```
 
 ## What You'll Get
